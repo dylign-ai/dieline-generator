@@ -1,6 +1,6 @@
 # Dylign Dieline Generator
 
-An open-source, parametric packaging dieline generator for CPG brands, packaging designers, and developers. Choose a packaging structure, enter your dimensions, review the dieline and the 3D model, and download a full-size vector file. The standalone editor runs in your browser without an account.
+An open-source, parametric packaging dieline generator for CPG founders, packaging designers, graphic designers, developers, and AI agents. Choose a packaging structure, enter your dimensions, review the dieline and the 3D model, and download a full-size vector file. The standalone editor runs in your browser without an account.
 
 [Try the hosted Dylign Dieline Generator](https://dylign.com/tools/dieline-generator).
 
@@ -66,7 +66,7 @@ See [contributing](CONTRIBUTING.md) to propose a change or report a geometry iss
 
 ## Custom packaging
 
-Dylign offers online design, pricing, printed samples, and custom packaging orders. [Explore custom packaging with Dylign](https://dylign.com/).
+On Dylign, use a 3D preview, get an instant quote, request printed samples, and place custom packaging orders. [Explore custom packaging with Dylign](https://dylign.com/).
 
 ## License
 
